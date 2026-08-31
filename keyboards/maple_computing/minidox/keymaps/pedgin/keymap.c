@@ -40,7 +40,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 /* Lower.
  *
  * ,----------------------------------.           ,----------------------------------.
- * | ESC  |  End |  Up  | Home | PgUp |           |      |   [  |   ]  |   -  |  BS  |
+ * | ESC  | Home |  Up  |  End | PgUp |           |      |   [  |   ]  |   -  |  BS  |
  * |------+------+------+------+------|           |------+------+------+------+------|
  * | TAB  | Left | Down | Right| PgDn |           |      |   (  |   )  |   +  |  Del |
  * |------+------+------+------+------|           |------+------+------+------+------|
@@ -53,7 +53,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  *                                `------'    `------'
  */
 [_LOWER] = LAYOUT(
-          KC_ESC,          KC_END,           KC_UP,         KC_HOME,         KC_PGUP,             _______,         KC_LBRC,         KC_RBRC,         KC_MINS,         KC_BSPC,
+          KC_ESC,         KC_HOME,           KC_UP,          KC_END,         KC_PGUP,             _______,         KC_LBRC,         KC_RBRC,         KC_MINS,         KC_BSPC,
           KC_TAB,         KC_LEFT,         KC_DOWN,         KC_RGHT,         KC_PGDN,             _______,         KC_LPRN,         KC_RPRN,         KC_PLUS,          KC_DEL,
          _______,         _______,         _______,         _______,         _______,             _______,         KC_LCBR,         KC_RCBR,         KC_UNDS,          KC_INS,
                                            _______,         _______,         _______,             _______,         _______,         _______
